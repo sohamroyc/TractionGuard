@@ -1,0 +1,30 @@
+# Virtual environments
+backend/.venv/
+.venv/
+env/
+venv/
+ENV/
+
+# Python cache and temporary files
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Node modules and frontend builds
+frontend/node_modules/
+node_modules/
+frontend/dist/
+dist/
+
+# Logs
+*.log
+logs/
+
+# IDEs and OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
